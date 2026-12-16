@@ -1,0 +1,191 @@
+:root {
+    --mercado-verde: #1b6b3a;
+    --mercado-verde-escuro: #134e2a;
+    --mercado-verde-claro: #e8f5ed;
+    --mercado-laranja: #e67e22;
+    --mercado-laranja-claro: #fef3e6;
+    --mercado-fundo: #f6f7f2;
+    --mercado-texto: #1f2933;
+    --mercado-borda: #e2e6dc;
+}
+
+body {
+    background-color: var(--mercado-fundo);
+    color: var(--mercado-texto);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Cabeçalho estilo fachada de mercadinho */
+.navbar-mercado {
+    background: linear-gradient(135deg, var(--mercado-verde-escuro) 0%, var(--mercado-verde) 100%);
+    border-bottom: 4px solid var(--mercado-laranja);
+    box-shadow: 0 3px 12px rgba(19, 78, 42, 0.18);
+}
+
+.marca-icone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background-color: var(--mercado-laranja);
+    color: #fff;
+    font-size: 1.35rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.marca-subtitulo {
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Abas de navegação (Produtos / Fornecedores) */
+.nav-mercado .nav-link {
+    color: rgba(255, 255, 255, 0.88);
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    transition: all 0.2s ease;
+}
+
+.nav-mercado .nav-link:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.nav-mercado .nav-link.active {
+    background-color: #fff;
+    color: var(--mercado-verde-escuro);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Cartões do painel */
+.card-mercado {
+    border: 1px solid var(--mercado-borda);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(31, 41, 51, 0.04);
+    background-color: #fff;
+}
+
+.card-kpi {
+    border-left: 5px solid var(--mercado-verde);
+    transition: transform 0.15s ease;
+}
+
+.card-kpi:hover {
+    transform: translateY(-2px);
+}
+
+.card-kpi.kpi-laranja {
+    border-left-color: var(--mercado-laranja);
+}
+
+.card-kpi.kpi-alerta {
+    border-left-color: #dc3545;
+}
+
+.kpi-icone {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    background-color: var(--mercado-verde-claro);
+    color: var(--mercado-verde);
+}
+
+.kpi-icone.laranja {
+    background-color: var(--mercado-laranja-claro);
+    color: var(--mercado-laranja);
+}
+
+.kpi-icone.alerta {
+    background-color: #fdecea;
+    color: #dc3545;
+}
+
+/* Botões personalizados */
+.btn-mercado {
+    background-color: var(--mercado-verde);
+    border-color: var(--mercado-verde);
+    color: #fff;
+    font-weight: 600;
+}
+
+.btn-mercado:hover,
+.btn-mercado:focus {
+    background-color: var(--mercado-verde-escuro);
+    border-color: var(--mercado-verde-escuro);
+    color: #fff;
+}
+
+.btn-destaque {
+    background-color: var(--mercado-laranja);
+    border-color: var(--mercado-laranja);
+    color: #fff;
+    font-weight: 600;
+}
+
+.btn-destaque:hover,
+.btn-destaque:focus {
+    background-color: #cf6d17;
+    border-color: #cf6d17;
+    color: #fff;
+}
+
+/* Etiquetas de preço, código de barras e segmento */
+.etiqueta-preco {
+    display: inline-block;
+    background-color: var(--mercado-verde-claro);
+    color: var(--mercado-verde-escuro);
+    font-weight: 700;
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    border: 1px solid #c3e4cf;
+}
+
+.codigo-barras {
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 0.85rem;
+    background-color: #f1f3ee;
+    color: #3e4c59;
+    padding: 0.2rem 0.5rem;
+    border-radius: 5px;
+    border: 1px dashed #cbd2d9;
+}
+
+.badge-segmento {
+    background-color: var(--mercado-laranja-claro);
+    color: #9c4d0c;
+    border: 1px solid #f7d5b2;
+    font-weight: 600;
+}
+
+/* Tabelas e cabeçalhos de formulário */
+.tabela-mercado thead th {
+    background-color: #eef3ea;
+    color: var(--mercado-verde-escuro);
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 2px solid #d5e0cd;
+}
+
+.card-header-mercado {
+    background-color: var(--mercado-verde);
+    color: #fff;
+    font-weight: 600;
+    border-top-left-radius: 11px !important;
+    border-top-right-radius: 11px !important;
+}
+
+.rodape-mercado {
+    border-top: 1px solid var(--mercado-borda);
+    color: #616e7c;
+    font-size: 0.875rem;
+}
