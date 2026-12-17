@@ -1,3 +1,8 @@
+<!-- Dupla: CARLOS HENRIQUE MOREIRA DOS ANJOS
+            JOÃO VICTOR CASTELLEONI BAPTISTA XAVIER
+    Tema: script_mercadinho_sao_miguel.sql   PRODUTO E FORNECEDOR
+-->
+
 <?php
 declare(strict_types=1);
 
